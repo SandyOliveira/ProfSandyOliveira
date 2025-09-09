@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrutora de Programação - Sandy Oliveira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <h2>Prof Sandy Oliveira</h2>
+        <nav id="menu">
+            <a href="#sobre">Sobre Mim</a>
+            <a href="#servicos">Aulas</a>
+            <a href="#depoimentos">Depoimentos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        Transforme suas ideias em código 🚀
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section class="sobre" id="sobre">
+        <img src="assets/sandy.png" alt="Foto Sandy Oliveira">
+        <div class="sobre-texto">
+            <h2>Sobre Mim</h2>
+            <p>Sou instrutora de programação com mais de 4 anos de experiência. Ensino tecnologias como Python,
+                JavaScript, React e muito mais, sempre de forma prática e divertida, ajudando tanto iniciantes quanto
+                avançados a evoluírem na programação.</p>
+            <button class="btn" onclick="abrirModal('modalSobre')">Saiba Mais</button>
+        </div>
+    </section>
+
+    <!-- AULAS -->
+    <section id="servicos">
+        <h2 style="text-align:center; margin-top:20px;">Aulas de Programação</h2>
+        <p style="text-align:center; color:#aaa;">Transforme suas ideias em realidade com código!</p>
+
+        <div class="cursos-container">
+
+            <div class="curso-card">
+                <div class="curso-icon">🎮</div>
+                <h3>Design de Jogos</h3>
+                <p>Aprenda a criar jogos simples e complexos com JavaScript, explorando design, mecânicas e animações.
+                </p>
+                <!-- <a href="#" class="btn-saiba">Saiba mais</a> -->
+            </div>
+
+            <div class="curso-card">
+                <div class="curso-icon">🌐</div>
+                <h3>Desenvolvimento Web</h3>
+                <p>Domine HTML, CSS e JavaScript. Crie websites responsivos e interativos com Bootstrap 5.</p>
+                <!-- <a href="#" class="btn-saiba">Saiba mais</a> -->
+            </div>
+
+            <div class="curso-card">
+                <div class="curso-icon">📱</div>
+                <h3>Desenvolvimento de Apps</h3>
+                <p>Mergulhe no universo mobile! Crie aplicativos modernos com JavaScript e React Native.</p>
+                <!-- <a href="#" class="btn-saiba">Saiba mais</a> -->
+            </div>
+
+            <div class="curso-card">
+                <div class="curso-icon">🤖</div>
+                <h3>Inteligência Artificial</h3>
+                <p>Desenvolva IAs com Teachable Machine e APIs do Google. Transforme voz em texto e texto em voz.</p>
+                <!-- <a href="#" class="btn-saiba">Saiba mais</a> -->
+            </div>
+
+            <div class="curso-card">
+                <div class="curso-icon">🐍</div>
+                <h3>Programação em Python</h3>
+                <p>Aprenda Python, crie automações, soluções de software e prepare-se para desafios reais do mercado.
+                </p>
+                <!-- <a href="#" class="btn-saiba">Saiba mais</a> -->
+            </div>
+
+        </div>
+    </section>
+    <button class="btn btn-primary floating-btn" onclick="abrirModal('precosModal')" data-toggle="modal" data-target="#precosModal">
+        Ver Planos e Preços
+    </button>
+    <!-- DEPOIMENTOS -->
+    <div class="console" id="depoimentos">
+        <div class="console-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="console-title">> Alunos_satisfeitos.log</span>
+        </div>
+        <div class="console-body">
+            <div class="carousel">
+                <img src="assets/depoimentos/1.png" alt="Depoimento 1" class="active">
+                <img src="assets/depoimentos/2.png" alt="Depoimento 2">
+                <img src="assets/depoimentos/3.png" alt="Depoimento 3">
+                <img src="assets/depoimentos/4.png" alt="Depoimento 4">
+                <img src="assets/depoimentos/5.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/6.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/7.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/8.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/9.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/10.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/11.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/12.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/13.png" alt="Depoimento 5">
+                <img src="assets/depoimentos/15.png" alt="Depoimento 5">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="contato">
+        <p>Entre em contato comigo e vamos programar juntos!</p>
+        <a href="https://wa.me/5538998523628" target="_blank" class="whatsapp">Falar no WhatsApp</a>
+    </footer>
+
+    <!-- MODAL SOBRE -->
+    <div class="modal" id="modalSobre">
+        <div class="modal-content">
+            <span class="close" onclick="fecharModal('modalSobre')">&times;</span>
+            <h2>Mais sobre mim</h2>
+            <p>
+                Cresci na zona rural, onde nem sinal de telefone existia, mas foi justamente nesse cenário que despertei
+                meu interesse pela tecnologia. Em 2016 iniciei minha formação em Tecnologia em Análise e Desenvolvimento
+                de Sistemas, e em 2021 comecei minha carreira como instrutora de programação em uma empresa
+                internacional.
+                Desde então, sigo nessa área, também atuando como freelancer, sempre com o propósito de compartilhar
+                conhecimento e transmitir minha paixão pela programação aos meus alunos.
+            </p>
+        </div>
+    </div>
+
+    <!-- MODAL PLANOS -->
+    <div class="modal" id="precosModal">
+        <div class="modal-content">
+            <span class="close" onclick="fecharModal('precosModal')">&times;</span>
+            <h2>Planos de Aulas</h2>
+            <img src="planos.jpeg" alt="Tabela de planos" style="width:100%; border-radius:8px;">
+            <a href="https://wa.me/5538998523628" target="_blank" class="whatsapp">Quero esse plano</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
